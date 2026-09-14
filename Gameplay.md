@@ -80,5 +80,5 @@ Permet de lancer la partie pour jouer à un seul joueur
 
 **2 Player Button :** 
 Permet de lancer la partie pour jouer à deux joueurs 
-<br>
+<br><br>
 ## [Déroulement du jeu](Déroulement-du-jeu)
