@@ -11,6 +11,11 @@ Bienvenue sur le wiki de Donkey Kong un jeux video arcade 2D.
 * Modes de jeu
 * Score
 * Type de mouvement
-* Déroulement du jeu  
+* Déroulement du jeu
+### [Physique du jeu et statistique](Physique du jeu et statistique)
+* Mouvements
+* Dommages
+* Modèles physique général
+* Caractéristique de l'IA 
 
 
