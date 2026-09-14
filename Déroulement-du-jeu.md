@@ -55,6 +55,26 @@ Lors du niveau 2, cette étape intermédiaire s’ajoute
 <br clear="left">
 <br><br>
 
+<img width="495" height="739" alt="Capture d&#39;écran 2026-09-14 151604" src="https://github.com/user-attachments/assets/7810a986-190f-4fef-91fc-1ade46fbfc02" align="right" width="300" />
+
+Dans cette étape intermédiaire Jumpman va devoir
+monter pour atteindre sa copine, mais beaucoup plus
+d’obstacles vont être présents. Il va y avoir les 
+ennemies qu’il va pouvoir esquiver ou tuer avec le 
+marteau et  les cailloux sur le tapis roulant du 
+premier pont. Il va aussi devoir se confronter à des
+échelles qui se replient et qui l’empêche de monter. Il
+pourra aussi faire faire grossir son score avec 
+des bonus présents. Une fois sa copine atteint un 
+autre étape du niveau s’affiche avant d’arriver une
+ nouvelle fois à l’étape finale. 
+
+<br clear="right">
+<br><br>
+
+
+
+
 
 
  
