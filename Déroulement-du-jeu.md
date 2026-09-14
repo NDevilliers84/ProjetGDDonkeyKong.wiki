@@ -37,6 +37,26 @@ d’atteindre l’étape finale.
 <br clear="right">
 <br><br>
 
+<img width="510" height="692" alt="Capture d&#39;écran 2026-09-14 151358" src="https://github.com/user-attachments/assets/e5f9a089-c99d-4df0-9599-6d696267f2fe" align="left" width="300" />
+
+Lors du niveau 2, cette étape intermédiaire s’ajoute 
+                                                               avant de passer à l’étape finale. Ici Jumpman va
+                                                               devoir encore une fois monter pour atteindre sa 
+                                                               copine  mais légèrement différemment, l’objectif du 
+                                                               niveau est en hauteur mais, le niveau se fait plutôt  
+                                                               horizontalement. Jumpman va devoir sauter sur des 
+                                                               plateformes en mouvement sans tomber pour                     
+                                                               avancer tout en évitant les ennemies et les ressorts,
+                                                               Il va pouvoir ramasser comme dans le niveau final                                                                                                                        
+                                                               des bonus de score. Une fois sa copine atteint le 
+                                                               niveau final se lance à nouveau et une fois terminé
+                                                               une nouvelle étape vient s’ajouter à la liste
+
+<br clear="left">
+<br><br>
+
+
+
  
    
 
