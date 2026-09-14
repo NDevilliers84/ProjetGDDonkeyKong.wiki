@@ -1,12 +1,20 @@
 Au fur et à mesure que vous avancez dans le jeu il s'intensifie, le joueur doit se déplacer vers le haut en montant aux échelles placer entre les plateformes, plus il avance plus les échelles par plateforme se font rare; son but est d’aller sur la plateforme la plus haute ou il retrouvera sa copine. Pendant ce temps Donkey Kong lui lance des tonneaux qu’il va devoir esquiver ou détruire en récupérant des marteaux placés sur la map et un petit feu en bas de la map fait de temps en temps apparaître un ennemi qui monte aussi les échelles pour attaquer le joueur. 
+
 <br>
+
 Une fois sa copine atteint un nouveau niveau différent se lance ou le principe n’est plus de juste monter mais de casser des piliers en trouvant les meilleurs chemin pour ne pas croiser les ennemis beaucoup plus agressifs. Si le joueur parvient à casser tous les piliers, il met fin au premier level et le second se lance.
+
 <br>
+
  Pour la première manche du second Level cela est la même manche que le premier Level avec beaucoup plus de difficultés c’est sur la deuxième manches que cela change au lieu de casser les piliers il faut récupérer sa copine dans une carte différentes de la première avec des plateforme qui bouge. Ainsi pour terminer le Level 2 la carte des piliers revient et le principes et le même casser tous les piliers pour passer au level suivant.  
-CLe troisième Level se lance et on va retrouver la même chose qu’au début de la manche 1 avec la carte que les deux précédents. Puis la manche deux se lance et une nouvelle carte apparaît avec un tonneau d'huile d'où proviennent des monstres enflammés et le but du joueur reste de sauver sa copine en haut de la carte sans se faire toucher par les ennemis. Pour la manche 3 et 4 cela va se répéter on va retrouver la fin du Level 2 avec la carte des plateformes qui bouge et les piliers a casser. 
+Le troisième Level se lance et on va retrouver la même chose qu’au début de la manche 1 avec la carte que les deux précédents. Puis la manche deux se lance et une nouvelle carte apparaît avec un tonneau d'huile d'où proviennent des monstres enflammés et le but du joueur reste de sauver sa copine en haut de la carte sans se faire toucher par les ennemis. Pour la manche 3 et 4 cela va se répéter on va retrouver la fin du Level 2 avec la carte des plateformes qui bouge et les piliers a casser.
+
 <br>
+
 Les Levels continuent jusqu'à que le joueur n’est plus de vie, ainsi une partie pourra être relancée.
+
 <br>
+
 Chaque niveau doit être fait dans un temps impartie qui est affiché sous forme de bonus en haut à droite de l’écran, il se décompte de 100 en 100, si le joueur termine le niveau avant qu’il soit à 0 il gagne un bonus de score, sinon il perd le niveau.
 
 
