@@ -7,5 +7,6 @@ Donkey Kong est un jeu de plateforme fixe avec une progression verticale conçu 
 <img width="800" height="1033" alt="DonkeyKongArt JPG" src="https://github.com/user-attachments/assets/b3e94f4f-e588-447b-9258-316139b088f3"/>
 
 # Contexte
+Donkey Kong est sorti en 1981 pour sauver la filiale Nintendo of America après l'échec commercial d'une précédente borne d'arcade nommée Radarscope.
 # Genre
 # Console
