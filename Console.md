@@ -1,0 +1,1 @@
+Le jeu sera disponible uniquement sur borne d’arcade à cette époque. Un deuxième joueur est possible avec un système arcade ou l’un joue jusqu’à ce qu’il perde puis la partie de l’autre commence et ainsi de suite 
