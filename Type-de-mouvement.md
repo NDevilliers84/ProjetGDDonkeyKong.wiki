@@ -1,5 +1,11 @@
+<table>
+<tr>
+<td width="350">
 
 <img width="308" height="422" alt="Capture d&#39;écran 2026-09-11 162240" src="https://github.com/user-attachments/assets/59dec1ac-0108-42c8-9ed4-893a577a2ba8" />
+
+</td>
+<td>
 
 **Joystick vers le haut :** 
 Monter à l'échelle 
@@ -12,6 +18,10 @@ se déplacer vers la droite
 
 **Joystick vers la gauche :** 
 se déplacer vers la gauche
+
+</td>
+</tr>
+</table>
 
 <img width="278" height="220" alt="Capture d&#39;écran 2026-09-11 162340" src="https://github.com/user-attachments/assets/2e60c611-f4f9-4681-b187-6bcc1decdda1" />
 
