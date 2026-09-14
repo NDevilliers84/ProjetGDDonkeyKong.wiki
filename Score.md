@@ -5,6 +5,8 @@ Il y a plusieurs façon de gagner du score dans Donkey Kong la première étant 
 <br>
  - + 100 points saut au dessus de 1 tonneau ou d’un ennemies 
  - + 300 points saut au dessus de deux tonneaux a la suite ou de deux ennemies 
+<br>
+<br>
 Ensuite on peut détruire des tonneaux avec le marteau cela rapporte :
 <br>
 + 300 points 
