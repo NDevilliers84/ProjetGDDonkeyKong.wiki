@@ -167,6 +167,13 @@ autre étape du niveau s’affiche avant d’arriver une
 |<img width="97" height="82" alt="Capture d&#39;écran 2026-09-14 162626" src="https://github.com/user-attachments/assets/683d0f4d-5eff-42b8-b962-da55add3ada5" />|Tonneaux|Ce sont les tonneaux envoyés par Donkey Kong|
 |<img width="96" height="93" alt="Capture d&#39;écran 2026-09-14 162727" src="https://github.com/user-attachments/assets/eb201282-a5c9-4c63-9daf-c1cee0f67adc" />|Tonneaux de fer|Ce sont beaucoup plus dangereux, ils roulent plus vite, ne rebondissent pas sur les escaliers, et surtout, s'ils entrent en collision avec un récipient de pétrole, ils s'enflamment pour devenir des FireBall qui doivent être évitées à tout prix.|
 |<img width="96" height="97" alt="Capture d&#39;écran 2026-09-14 162820" src="https://github.com/user-attachments/assets/2bfa418e-e7c9-4a4f-8b82-9ebac58b259d" />|Ressort|Le ressort rebondit, Jumpman doit l’éviter pour ne pas mourir|
+# Items Bonus 
+|Image|Name|Détails|
+|-----|-----|-----|
+|<img width="89" height="98" alt="Capture d&#39;écran 2026-09-14 163108" src="https://github.com/user-attachments/assets/49113459-9ba9-4219-a6ce-db1f77b428c0" />|Marteau|Une fois récupérer le marteau permet à Jumpman de tuer et détruire les ennemies et les obstacles|
+|<img width="118" height="27" alt="Capture d&#39;écran 2026-09-14 163147" src="https://github.com/user-attachments/assets/3e0359f9-8f4a-461e-b87e-e9b0816ee31e" />|Affaires de Pauline|Les affaires de pauline sont collectable et donnent des points de score au Joueur|
+
+
 
 
 
