@@ -19,6 +19,10 @@ Les Levels continuent jusqu'à que le joueur n’est plus de vie, ainsi une part
 <br>
 Chaque niveau doit être fait dans un temps impartie qui est affiché sous forme de bonus en haut à droite de l’écran, il se décompte de 100 en 100, si le joueur termine le niveau avant qu’il soit à 0 il gagne un bonus de score, sinon il perd le niveau.
 # Modes de jeu
+Il n’y a qu’un seul mode de jeu sur Donkey Kong avec 4 cartes différentes, Cependant il peut être joué à un ou deux joueurs. En mode deux joueurs, le joueur 1 commence et joue
+avec Jumpman.
+<br>
+ Une fois que le joueur 1 perd une vie, le joueur deux joue avec Jumpman et recommencera depuis le début avec son propre score.
 # Score
 # Type de mouvement
 - [Déroulement du jeu](Déroulement-du-jeu)
