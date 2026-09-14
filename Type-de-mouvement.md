@@ -1,5 +1,5 @@
 
-<img width="308" height="422" alt="Capture d&#39;écran 2026-09-11 162240" src="https://github.com/user-attachments/assets/59dec1ac-0108-42c8-9ed4-893a577a2ba8" />
+<img width="308" height="422" alt="Capture d&#39;écran 2026-09-11 162240" src="https://github.com/user-attachments/assets/59dec1ac-0108-42c8-9ed4-893a577a2ba8" />align="left" width="300">
 
 **Joystick vers le haut :** 
 Monter à l'échelle 
