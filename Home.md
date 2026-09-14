@@ -1,2 +1,2 @@
 Bienvenue sur le wiki de Donkey Kong un jeux video arcade 2D.
-Ce Wiki accueil et rassemble tous les documents de conceptions et ressources créées afin de formaliser le concept et de documenter toutes les phases de production du jeu.
+# Ce Wiki accueil et rassemble tous les documents de conceptions et ressources créées afin de formaliser le concept et de documenter toutes les phases de production du jeu.
