@@ -157,3 +157,26 @@ autre étape du niveau s’affiche avant d’arriver une
 <br><br>
 
 # Différents personnages
+|Image|Name|Details|
+|-----|-----|-----|
+|<img width="187" height="124" alt="Capture d&#39;écran 2026-09-14 162016" src="https://github.com/user-attachments/assets/acd41a4a-6441-4de7-8381-e291000e6dc9" />|Donkey Kong|Donkey Kong est le grand méchant qui capture la copine de Jumpman c’est lui qui jette les tonneaux dans le premier niveau|
+|<img width="151" height="151" alt="Capture d&#39;écran 2026-09-14 162153" src="https://github.com/user-attachments/assets/5d93ce90-109c-4fd0-b96c-b06202122f94" />|Jumpman|Jumpman est le personnage principal contrôlé par le joueur|
+|<img width="69" height="136" alt="Capture d&#39;écran 2026-09-14 162317" src="https://github.com/user-attachments/assets/49d9a5d2-7cf1-4826-8eee-fd491f7ecd43" />|Pauline|Pauline est la copine de Jumpman elle se fait capturer par Donkey Kong|
+|<img width="143" height="69" alt="Capture d&#39;écran 2026-09-14 162405" src="https://github.com/user-attachments/assets/24c3c823-fe21-40f5-b018-752ce1e82fb0" />|FireBall|Les Fireball sont des ennemies qui montent descendant et avance pour coincer Jumpman dans les niveaux|
+|<img width="137" height="69" alt="Capture d&#39;écran 2026-09-14 162537" src="https://github.com/user-attachments/assets/0a0bfe8e-5db0-4b7b-9eb6-185f8a40177f" />|Blue FireBall|Les Blue FireBall sont des FireBall plus agressive|
+|<img width="97" height="82" alt="Capture d&#39;écran 2026-09-14 162626" src="https://github.com/user-attachments/assets/683d0f4d-5eff-42b8-b962-da55add3ada5" />|Tonneaux|Ce sont les tonneaux envoyés par Donkey Kong|
+|<img width="96" height="93" alt="Capture d&#39;écran 2026-09-14 162727" src="https://github.com/user-attachments/assets/eb201282-a5c9-4c63-9daf-c1cee0f67adc" />|Tonneaux de fer|Ce sont beaucoup plus dangereux, ils roulent plus vite, ne rebondissent pas sur les escaliers, et surtout, s'ils entrent en collision avec un récipient de pétrole, ils s'enflamment pour devenir des FireBall qui doivent être évitées à tout prix.|
+|<img width="96" height="97" alt="Capture d&#39;écran 2026-09-14 162820" src="https://github.com/user-attachments/assets/2bfa418e-e7c9-4a4f-8b82-9ebac58b259d" />|Ressort|Le ressort rebondit, Jumpman doit l’éviter pour ne pas mourir|
+
+
+
+
+
+
+
+
+
+
+
+
+
