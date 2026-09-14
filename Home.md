@@ -4,8 +4,8 @@ Bienvenue sur le wiki de Donkey Kong un jeux video arcade 2D.
 ###  Concept de jeu 
 - [Introduction](Introduction)
 - [Contexte](Contexte)
-  - [Genre](Genre)
-  - [Console](Console)
+ - [Genre](Genre)
+ - [Console](Console)
 ### Gameplay
 * Mécanique de jeu 
 * Modes de jeu 
