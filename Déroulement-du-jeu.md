@@ -8,7 +8,37 @@ avec; dans les deux cas des points sont donnés au joueur pour faire grossir son
 mourir à cause d’une chute fatale, pour rejoindre sa copine, une fois atteinte Donkey kong s’échappe et la deuxième partie du niveau 1 se lance.
 
 <br clear="left">
-<br><br>    
+<br><br> 
+
+
+<img width="500" height="750" alt="Capture d&#39;écran 2026-09-14 151048" src="https://github.com/user-attachments/assets/cfa233ff-0b55-4f37-91c2-d0e4d3a678b5" align="right" width="300" />
+
+
+Dans cette deuxième partie le but est complètement 
+différent Jumpman a pour mission de marcher sur 
+les passerelles jaunes pour les détruire tout 
+en évitant ou en détruisant avec les marteaux,
+ les ennemies qui spawn, cette fois ci Donkey Kong
+ ne lance rien, ce sont les petite boules de feu qui 
+spawn une part une pour bloquer Jumpman, 
+il peut lui aussi les bloquer en marchant sur les 
+passerelles pour qu’elles ne puissent plus les 
+emprunter. Chaque ennemies détruit rapporte des
+points, il y a aussi des bonus en rose qui apporte du 
+score une fois ramassés. Une fois toutes les 
+passerelles détruitent Donkey Kong tombe et 
+Jumpman retrouve sa copine. Ce niveau est le final
+c’est celui ou on vint Donkey Kong,
+après ça le niveau 2 se lance, on repart sur la 
+première étape mais plus vive, plus complexe et une 
+fois terminé une nouvelles étape s’ajoute avant 
+d’atteindre l’étape finale.
+
+<br clear="right">
+<br><br>
+
+ 
+   
 
 
 
