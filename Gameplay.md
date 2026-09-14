@@ -80,7 +80,7 @@ Permet de lancer la partie pour jouer à un seul joueur
 
 **2 Player Button :** 
 Permet de lancer la partie pour jouer à deux joueurs 
-<br><br><br>
+<br><br><br><br>
 # Déroulement du jeu
 Le joueur insère une pièce puis lance la partie. Une fois commencé la partie commence sur le niveau 1, sur la première map avec les tonneaux  le background de ce niveau est noir.
 
