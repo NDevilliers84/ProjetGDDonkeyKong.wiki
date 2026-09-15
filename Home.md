@@ -1,5 +1,11 @@
 Bienvenue sur le wiki de Donkey Kong un jeux video arcade 2D.
 <br>Ce Wiki accueil et rassemble tous les documents de conceptions et ressources créées afin de formaliser le concept et de documenter toutes les phases de production du jeu
+
+<img width="800" height="1033" alt="DonkeyKongArt JPG" src="https://github.com/user-attachments/assets/b3e94f4f-e588-447b-9258-316139b088f3"/>
+
+
+
+
 #  Sommaire
 ### [1. Concept de jeu](1.-Concept-de-jeu) 
 * Introduction
