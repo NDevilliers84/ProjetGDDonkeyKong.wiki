@@ -4,6 +4,8 @@ La borne d'arcade Donkey Kong, créée par Nintendo et conçue par Shigeru Miyam
 <br clear="left">
 <br><br>
 
+# Spécification technique de la borne arcade 
+
  
 
 
