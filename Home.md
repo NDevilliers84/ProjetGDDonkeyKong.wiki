@@ -20,6 +20,9 @@ Bienvenue sur le wiki de Donkey Kong un jeux video arcade 2D.
 * Caractéristique de l'IA
 ### [Interface Utilisateur](Interface-Utilisateur)
 * HUD
-* Hiérarchie du Game Flow 
+* Hiérarchie du Game Flow
+### [Analyse Technique](Analyse Technique)
+*Spécification de la borne arcade
+### [Crédits de jeu](Crédits de jeu)
 
 
