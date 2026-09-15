@@ -22,7 +22,6 @@ Bienvenue sur le wiki de Donkey Kong un jeux video arcade 2D.
 * HUD
 * Hiérarchie du Game Flow
 ### [5. Artwork](5.-Artwork)
-* Objectif
 ### [6. Son et Musique](6.-Son-et-Musique)
 ### [7. Analyse Technique](7.-Analyse-Technique)
 * Spécification de la borne arcade
