@@ -4,7 +4,29 @@ La borne d'arcade Donkey Kong, créée par Nintendo et conçue par Shigeru Miyam
 <br clear="left">
 <br><br>
 
-# Spécification technique de la borne arcade 
+# Spécification technique de la borne arcade
+
+|Nom|Details|
+|-----|-----
+|CPU principal|Zilog Z80 @ 3,072 MHz|
+|CPU sonore|I8035 @ 400 kHz|
+|Son|Mono non amplifié (ampli 1 canal requis), circuits discrets|
+|Résolution vidéo|256 × 224 px @ 60,6 Hz|
+|Moniteur|Raster, orientation verticale, couleur (256 couleurs)|
+|Sprites|128 sprites 16×16 px (premier plan) + 256 tuiles 8×8 px (arrière-plan)|
+|Joueurs|1 à 2 (alterné, non simultané)|
+|Commandes|Joystick 4 directions + 1 bouton (saut)|
+|Types de cabine|Upright/Standard, Cabaret/Mini, Cocktail Table|
+|Poids|~93 kg|
+|Dimensions|~170 cm|
+|Construction|Panneaux MDF 15 mm (standard japonais)|
+
+
+
+
+
+
+ 
 
  
 
