@@ -21,6 +21,8 @@ Bienvenue sur le wiki de Donkey Kong un jeux video arcade 2D.
 ### [4. Interface Utilisateur](4.-Interface-Utilisateur)
 * HUD
 * Hiérarchie du Game Flow
+### [5. Artwork](5.-Artwork)
+* Objectif
 ### [6. Analyse Technique](6.-Analyse-Technique)
 * Spécification de la borne arcade
 ### [7. Crédits de jeu](7.-Crédits-de-jeu)
